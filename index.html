@@ -295,7 +295,7 @@
 
                 let startTime = performance.now();
                 // 🛑 記憶體保險絲：防止瀏覽器崩潰 (設定在 150 萬種狀態)
-                const MAX_STATES = 1500000; 
+                const MAX_STATES = 1500000000; 
 
                 while (head < queue.length) {
                     // 保險絲檢查
